@@ -1,0 +1,108 @@
+   * {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #121212);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 10px;
+}
+.container {
+  background: #1f1f2e;
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+h2 {
+  color: #00bfa6;
+  margin-bottom: 15px;
+}
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin: 10px 0;
+  font-size: 15px;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background: #00bfa6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+button:hover {
+  background: #03dac5;
+}
+#strengthBar {
+  width: 100%;
+  height: 10px;
+  background: #333;
+  border-radius: 8px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+#bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 8px;
+  background: transparent;
+  transition: width 0.4s, background 0.4s;
+}
+#strengthText {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.generator-section {
+  border-top: 1px solid #333;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+.options {
+  text-align: left;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.options label {
+  display: block;
+  margin: 5px 0;
+}
+.entropy {
+  font-size: 13px;
+  color: #a0a0a0;
+  margin-bottom: 10px;
+}
+.tips {
+  text-align: left;
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 10px;
+}
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+    max-width: 95%;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  button {
+    font-size: 14px;
+  }
+}

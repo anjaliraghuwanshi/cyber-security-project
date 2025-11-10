@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Strength Checker & Generator</title>
+   <link rel="stylesheet" href = "passshield.css">
+  
+</head>
+<body>
+    
+  <div class="container">
+    <h2>🛡 PassShield</h2>
+
+    <!-- Password Strength Checker -->
+    <input type="text" id="passwordInput" placeholder="Enter password..." />
+    <div id="strengthText">Strength: </div>
+    <div id="strengthBar"><div id="bar"></div></div>
+    <div class="entropy" id="entropyDisplay">Entropy: 0 bits</div>
+
+    <!-- Password Tips -->
+    <div class="tips" id="tips"></div>
+
+    <!-- Password Generator -->
+    <div class="generator-section">
+      <h3>Generate Strong Password</h3>
+      <label for="length">Length:</label>
+      <input type="number" id="length" min="4" max="30" value="12" />
+
+      <div class="options">
+        <label><input type="checkbox" id="includeLower" checked /> Include Lowercase</label>
+        <label><input type="checkbox" id="includeUpper" checked /> Include Uppercase</label>
+        <label><input type="checkbox" id="includeNumbers" checked /> Include Numbers</label>
+        <label><input type="checkbox" id="includeSymbols" checked /> Include Symbols</label>
+      </div>
+
+      <button id="generateBtn">Generate Password</button>
+      <input type="text" id="generatedPassword" readonly />
+      <button id="copyBtn">Copy to Clipboard</button>
+    </div>
+  </div>
+  
+  <script src="passshield.js"></script>
+</body>
+</html>
